@@ -1634,3 +1634,13 @@ footer {
   .crm-stage-btn { padding: 5px 6px; font-size: 11px; }
   .crm-tabs { gap: 3px; }
 }
+@media (min-width: 1025px) {
+  .vurt-top-row { flex-wrap: nowrap; }
+  .vurt-top-row > div { flex: 1 1 auto; min-width: 0; }
+  .vurt-top-row > img { flex: 0 0 auto; margin-left: auto; }
+}
+@media (min-width: 1025px) {
+  .vurt-top-row { position: relative; display: block; }
+  .vurt-top-row > img { position: absolute; top: 0; right: 0; height: 40px; }
+  .vurt-top-row h2 { padding-right: 0; }
+}
