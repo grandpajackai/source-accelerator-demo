@@ -14,10 +14,10 @@
   const stackData = {
     ops: {
       deliverables: [
-        { t: "Growth Diagnostic & Plan", s: "A baseline review of each company's customers, revenue, marketing, and current costs, followed by a prioritized growth plan for the Fellowship year." },
-        { t: "Brand Guidelines", s: "Clear positioning, customer messaging, and visual guidelines so each founder presents the company consistently to customers, operators, and investors." },
-        { t: "Conversion Website", s: "A new or improved website with clear offers and tracked calls to action, giving every SPARC introduction a place to learn more and take the next step." },
-        { t: "Measurement & Reporting", s: "Conversion tracking that connects marketing spend to leads, customers, and revenue, with monthly reporting shared with the founder and The Source." },
+        { t: "Growth Diagnostic & Plan", s: "We review each company's customers, revenue, marketing, and current costs. Then we create a prioritized growth plan for the Fellowship year." },
+        { t: "Brand Guidelines", s: "We define each company's positioning, customer messaging, and visual guidelines. This helps founders present their company consistently to customers, operators, and investors." },
+        { t: "Conversion Website", s: "We build or improve the company's website with clear offers and tracked calls to action. New contacts from SPARC can use the site to learn more and take the next step." },
+        { t: "Measurement & Reporting", s: "Conversion tracking connects marketing spend to leads, customers, and revenue. We share monthly reports with the founder and The Source." },
       ],
       outcomeTitle: "A clear starting point for every fellow",
       outcomes: [
@@ -28,13 +28,13 @@
     },
     growth: {
       deliverables: [
-        { t: "Paid Acquisition & Direct Sales", s: "Consumer companies get tested Meta and Google campaigns; business-to-business companies get targeted outreach. Plans reflect Gil Marketing's experience managing $30M+ in ad spend annually." },
-        { t: "Custom CRM & Follow-Up", s: "A CRM that captures new leads and the introductions founders receive through SPARC, then automates follow-up so those connections turn into conversations." },
-        { t: "Email & SMS Nurturing", s: "Welcome, lead-nurture, and customer-retention flows built to move prospects toward a purchase and bring existing customers back." },
-        { t: "AI Operations & Automation", s: "Map how the company runs day to day, then automate repetitive work such as lead routing, follow-up, reporting, scheduling, and customer support, so the team spends its time on customers." },
-        { t: "Cost Reduction & Tool Consolidation", s: "Review software subscriptions, manual processes, and vendor spend, and replace overlapping tools with owned systems and automations that lower monthly operating costs." },
+        { t: "Paid Acquisition & Direct Sales", s: "We run tested Meta and Google campaigns for consumer companies. For business-to-business companies, we use targeted outreach. Gil Marketing manages more than $30 million in ad spend annually." },
+        { t: "Custom CRM & Follow-Up", s: "The CRM captures new leads and introductions from SPARC. Automated follow-ups help turn those connections into conversations." },
+        { t: "Email & SMS Nurturing", s: "Automated welcome emails and messages help new prospects move toward a purchase. Retention campaigns bring existing customers back." },
+        { t: "AI Operations & Automation", s: "We map the systems the company uses to run its daily business operations. Then we automate administrative work, such as invoicing, data entry, employee onboarding, scheduling, and internal reporting. This saves the team time and reduces operating costs." },
+        { t: "Cost Reduction & Tool Consolidation", s: "We review software subscriptions, manual processes, and vendor spending. Then we replace overlapping tools with owned systems and automations. This lowers monthly operating costs." },
       ],
-      outcomeTitle: "Revenue growth with leaner operations",
+      outcomeTitle: "Drive your growth with efficient operations.",
       outcomes: [
         "Matches acquisition channels to each company's business model",
         "Keeps operator, customer, and investor introductions from going cold",
@@ -43,11 +43,11 @@
     },
     content: {
       deliverables: [
-        { t: "Founder Story Production", s: "Short videos and written stories explaining what each Fellowship company does, who it serves, and why customers should choose it." },
+        { t: "Founder Story Production", s: "We create short videos and written stories about each Fellowship company. They explain what the company does, whom it serves, and why customers should choose it." },
         { t: "Episodic Series & Documentaries", s: "Multi-episode series and short documentaries on SPARC Fellowship companies, produced by Gil Marketing and published as VURT content. Proposed as a new format alongside the SPARC event and founder videos The Source already shares." },
         { t: "Clips for Ads & Social", s: "Every story, episode, and documentary is cut into short clips for paid ads, LinkedIn, Instagram, TikTok, and YouTube." },
         { t: "Proposed VURT Spotlight", s: "A proposed Accelerator Spotlight row featuring SPARC Fellowship companies and their series, with tracked links leading viewers to each company's website." },
-        { t: "Content Tied to Sales", s: "Calls to action and campaign links that connect content to inquiries, sign-ups, and sales in the company's CRM." },
+        { t: "Content Tied to Sales", s: "We add calls to action and tracked links to each piece of content. These connect content to inquiries, sign-ups, and sales in the company's CRM." },
       ],
       outcomeTitle: "Visibility that supports customer growth",
       outcomes: [
@@ -387,7 +387,7 @@
     row: {
       eyebrow: "PLACEMENT 01 · CURATED ROW",
       title: '"Presented By" Curated Title Row',
-      desc: "A brand owns a high-visibility curated shelf on the VURT homepage and mobile app (e.g., After Dark Thrillers or Romance Picks) with co-branded artwork and clickable sponsor card.",
+      desc: "A brand sponsors a prominent curated shelf on the VURT homepage and in the mobile app. Examples include After Dark Thrillers and Romance Picks. The shelf features co-branded artwork and a clickable sponsor card.",
       bullets: [
         "100% share-of-voice on a marquee discovery row across Web, iOS, and Android",
         "Native look that elevates the VURT experience instead of generic search banners",
@@ -410,7 +410,7 @@
     between: {
       eyebrow: "PLACEMENT 02 · BETWEEN-EPISODE BREAK",
       title: 'High-Attention Sponsor Card at "Play Next"',
-      desc: "Micro-dramas end on 60-to-90-second cliffhangers. Placing a clean 6-second sponsor card right at the natural Play Next transition captures peak viewer attention without interrupting a scene.",
+      desc: "Micro-drama episodes are 60 to 90 seconds long and often end on a cliffhanger. A six-second sponsor card appears at the natural Play Next transition. It captures viewer attention without interrupting a scene.",
       bullets: [
         "Shown on real VURT mobile playback (Love Under Fire Ep 1 → Ep 2)",
         "Drives direct tap-throughs for DTC brands with zero intrusive pop-ups",
@@ -424,7 +424,7 @@
     hero: {
       eyebrow: "PLACEMENT 03 · HOMEPAGE TAKEOVER",
       title: "Homepage Hero Premiere Takeover",
-      desc: "Pairs a new series drop with a single category-exclusive brand sponsor on VURT's #1 above-the-fold slot across web and mobile.",
+      desc: "A new series release is paired with one category-exclusive brand sponsor. The pairing appears at the top of VURT's web and mobile pages.",
       bullets: [
         "Built on VURT's real desktop hero layout (Featured Today)",
         "Includes co-branded trailer bumper, clickable sponsor CTA, and social clip tag",
@@ -438,7 +438,7 @@
     tv: {
       eyebrow: "PLACEMENT 04 · LIVING ROOM TV (CTV)",
       title: "Apple TV & Android TV Widescreen Sponsor Panel",
-      desc: "VURT's vertical series on 16:9 TVs leave clean side canvas on living-room screens. Turning that margin into a static/QR sponsor panel unlocks premium CTV CPMs without covering a single pixel of the story.",
+      desc: "VURT's vertical series leave empty space on the sides of widescreen TVs. Brands can place a static or QR-code ad in that space. The ad does not cover any part of the story.",
       bullets: [
         "Monetizes VURT's newly launched Apple TV and Android TV apps immediately",
         "Scan-to-shop QR code bridges living-room viewing directly to mobile checkout",
@@ -450,7 +450,7 @@
         '<div class="tv-mockup-sponsor">' +
         '<span class="presented-chip" style="align-self:flex-start;">APPLE TV · ANDROID TV SPONSOR</span>' +
         '<h4 style="margin:0;font-size:20px;color:#fff;">Living-Room QR Companion</h4>' +
-        '<p style="margin:0;font-size:13px;color:#a1a4b3;">While viewers binge vertical episodes in 4K on TV, your brand owns the widescreen panel with an instant scan-to-buy offer.</p>' +
+        '<p style="margin:0;font-size:13px;color:#a1a4b3;">Your brand’s ad appears beside the video while viewers watch vertical episodes in 4K. Viewers can scan the ad to shop.</p>' +
         '<div class="tv-qr-mock"><svg width="46" height="46" viewBox="0 0 46 46" fill="none"><rect width="46" height="46" rx="6" fill="#fff"/><rect x="5" y="5" width="12" height="12" fill="#09090d"/><rect x="8" y="8" width="6" height="6" fill="#fff"/><rect x="29" y="5" width="12" height="12" fill="#09090d"/><rect x="32" y="8" width="6" height="6" fill="#fff"/><rect x="5" y="29" width="12" height="12" fill="#09090d"/><rect x="8" y="32" width="6" height="6" fill="#fff"/><rect x="21" y="21" width="6" height="6" fill="#09090d"/><rect x="31" y="29" width="10" height="5" fill="#09090d"/><rect x="21" y="33" width="6" height="8" fill="#09090d"/></svg><div><strong style="display:block;font-size:13px;color:#fff;">Scan for Exclusive Offer</strong><span style="font-size:11.5px;color:#f5d680;">Tracked CTV Attribution</span></div></div>' +
         "</div></div></div>",
     },

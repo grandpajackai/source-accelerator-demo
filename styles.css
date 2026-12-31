@@ -1702,3 +1702,13 @@ footer {
 @media (max-width: 1024px) {
   .vision-grid, .vision-pillars { grid-template-columns: 1fr; }
 }
+
+/* Use the full menu when four chapter links do not fit. */
+@media (min-width: 781px) and (max-width: 1160px) {
+  .nav-chapters { display: none; }
+  .btn-mobile-menu { display: inline-flex; }
+}
+.mobile-drawer.open {
+  max-height: calc(100vh - var(--nav-h));
+  overflow-y: auto;
+}
