@@ -120,7 +120,7 @@ html body.rv-review .rv-mark {
   padding: 10px 12px !important;
   position: relative;
 }
-html body.rv-review .rv-mark :is(h1,h2,h3,h4,p,li,strong,span,div,a) {
+html body.rv-review .rv-mark:not(.rv-moved-section) :is(h1,h2,h3,h4,p,li,strong,span,div,a) {
   color: #301515 !important;
 }
 html body.rv-review section.rv-mark {
@@ -263,8 +263,8 @@ html body.rv-review .stack-outcome-box li.rv-mark { margin-top: 8px; }
 }
 body.rv-review.present-mode .rv-index { display: none; }
 
-html body.rv-review .rv-mark .rv-tag,
-html body.rv-review .rv-mark .rv-tag .rv-tag-num {
+html body.rv-review .rv-tag.rv-tag,
+html body.rv-review .rv-tag.rv-tag .rv-tag-num {
   color: #ffffff !important;
 }
 
@@ -308,4 +308,124 @@ html body.rv-review .rv-removed summary {
 html body.rv-review .rv-removed summary:focus-visible {
   outline: 2px solid var(--rv-red);
   outline-offset: -2px;
+}
+
+html body.rv-review .rv-move-info {
+  display: block;
+  margin: -2px 0 10px;
+  color: #a90d27 !important;
+  font: 600 12px/1.4 var(--font-sans);
+  letter-spacing: normal;
+  text-transform: none;
+}
+html body.rv-review section.rv-moved-section {
+  background: inherit !important;
+}
+/* Keep each moved section's original background while outlining it. */
+html body.rv-review section.rv-moved-section.section {
+  background: #fff !important;
+  color: var(--src-ink) !important;
+}
+html body.rv-review section.rv-moved-section.section-soft { background: var(--src-bg-soft) !important; }
+html body.rv-review section.rv-moved-section.section-peach { background: var(--src-peach-soft) !important; }
+html body.rv-review section.rv-moved-section.section-aqua { background: var(--src-aqua) !important; }
+
+html body.rv-review section.rv-moved-section :is(h1,h2,h3,h4) { color: var(--src-ink) !important; }
+html body.rv-review section.rv-moved-section .eyebrow { color: #fff !important; }
+html body.rv-review section.rv-moved-section .eyebrow-cyan { color: #066e72 !important; }
+html body.rv-review section.rv-moved-section .eyebrow-orange { color: #8c4405 !important; }
+html body.rv-review section.rv-moved-section .eyebrow-gold { color: var(--vurt-gold-bright) !important; }
+
+html body.rv-review .nav-chapters a.rv-mark {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 8px !important;
+  outline-offset: 0;
+  border-radius: 999px;
+  font-size: 12px;
+}
+html body.rv-review .nav-chapters a.rv-mark .rv-tag {
+  display: inline-block;
+  margin: 0;
+  padding: 1px 5px;
+  font-size: 10px !important;
+}
+html body.rv-review .nav-chapters a.rv-mark .rv-move-info { display: none; }
+
+html body.rv-review strong.rv-mark {
+  display: inline;
+}
+
+html body.rv-review section.rv-moved-section {
+  padding: 84px 0 !important;
+  outline: 2px dashed var(--rv-red) !important;
+  outline-offset: -6px;
+}
+@media (max-width: 760px) {
+ html body.rv-review section.rv-moved-section { padding: 48px 0 !important; }
+}
+
+html body.rv-review .rv-mark span.rv-tag,
+html body.rv-review .rv-mark span.rv-tag span.rv-tag-num,
+html body.rv-review section.rv-mark .rv-mark span.rv-tag {
+ color: #ffffff !important;
+ -webkit-text-fill-color: #ffffff !important;
+}
+html body.rv-review .nav-chapters a.rv-mark {
+ white-space: nowrap;
+}
+@media (max-width: 1250px) {
+ html body.rv-review .nav-chapters a.rv-mark .rv-tag .rv-tag-num {
+   display: none !important;
+ }
+}
+.rv-index-removed {
+ margin: 4px 0 0 12px;
+ font-size: 13px;
+ color: #a90d27;
+}
+.rv-index-removed summary {
+ cursor: pointer;
+ padding: 10px 0;
+}
+
+@media (min-width: 1025px) and (max-width: 1399px) {
+  html body.rv-review .top-nav .nav-sub,
+  html body.rv-review .top-nav .nav-divider {
+    display: none !important;
+  }
+  html body.rv-review .top-nav .nav-brand {
+    flex-shrink: 0;
+  }
+  html body.rv-review .nav-chapters a.rv-mark {
+    padding: 5px 6px !important;
+    font-size: 11px;
+    gap: 4px;
+  }
+  html body.rv-review .top-nav .nav-actions {
+    flex-shrink: 0;
+  }
+}
+
+/* Keep review annotations from crowding the chapter navigation. */
+html body.rv-review .top-nav .nav-sub,
+html body.rv-review .top-nav .nav-divider {
+  display: none !important;
+}
+html body.rv-review .top-nav .nav-brand,
+html body.rv-review .top-nav .nav-actions {
+  flex-shrink: 0;
+}
+html body.rv-review .nav-chapters a.rv-mark .rv-tag {
+  font-size: 0 !important;
+  padding: 2px 5px;
+}
+html body.rv-review .nav-chapters a.rv-mark .rv-tag .rv-tag-num {
+  display: inline !important;
+  font-size: 10px !important;
+}
+@media (min-width: 781px) and (max-width: 1280px) {
+  html body.rv-review .nav-chapters { display: none !important; }
+  html body.rv-review .btn-mobile-menu { display: inline-flex !important; }
 }
