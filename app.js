@@ -14,44 +14,44 @@
   const stackData = {
     ops: {
       deliverables: [
-        { t: "Custom CRM & Deal Pipeline", s: "Proprietary intake, lead scoring, investor reporting, and automated follow-up with zero bloated SaaS stack." },
-        { t: "Day-to-Day Operating SOPs", s: "Tight fulfillment workflows, SLA tracking, and weekly KPI scorecards so funded startups never leak cash." },
-        { t: "Proprietary Software & AI Agents", s: "Local-first AI automation built to lower operating burn and give each company owned tech equity." },
-        { t: "Investor-Ready P&L Visibility", s: "Live cohort metrics connecting spend, pipeline, CAC payback, and revenue for The Source leadership." },
+        { t: "Growth Diagnostic & Plan", s: "A baseline review of each company's customers, revenue, marketing, and current costs, followed by a prioritized growth plan for the Fellowship year." },
+        { t: "Brand Guidelines", s: "Clear positioning, customer messaging, and visual guidelines so each founder presents the company consistently to customers, operators, and investors." },
+        { t: "Conversion Website", s: "A new or improved website with clear offers and tracked calls to action, giving every SPARC introduction a place to learn more and take the next step." },
+        { t: "Measurement & Reporting", s: "Conversion tracking that connects marketing spend to leads, customers, and revenue, with monthly reporting shared with the founder and The Source." },
       ],
-      outcomeTitle: "Why this protects invested capital",
+      outcomeTitle: "A clear starting point for every fellow",
       outcomes: [
-        "Eliminates operational leaks in the first 30 days after funding",
-        "Replaces fragmented third-party software subscriptions with owned tools",
-        "Gives Ted, Hilmon, and co-investors real-time visibility across every company",
+        "Each company starts January 2027 with its own growth priorities",
+        "Founders have a consistent story after leaving the SPARC stage",
+        "The Source can see progress across the Fellowship cohort",
       ],
     },
     growth: {
       deliverables: [
-        { t: "Brand Guidelines & High-Converting Site", s: "Executive visual identity, conversion-engineered web presence, and launch funnel built in days." },
-        { t: "Paid Acquisition (Meta, Google & More)", s: "Backed by $30M+ annual ad spend experience across 100+ DTC brands and $425M+ in client Shopify revenue." },
-        { t: "Email & SMS Retention Engine", s: "Automated onboarding, lifecycle flows, and repeat-purchase campaigns built on $40M+ tracked email/SMS revenue." },
-        { t: "Automated B2B & Sponsor Outreach", s: "Verified founder and brand-buyer outbound pipelines filling sales calendars every week." },
+        { t: "Paid Acquisition & Direct Sales", s: "Consumer companies get tested Meta and Google campaigns; business-to-business companies get targeted outreach. Plans reflect Gil Marketing's experience managing $30M+ in ad spend annually." },
+        { t: "Custom CRM & Follow-Up", s: "A CRM that captures new leads and the introductions founders receive through SPARC, then automates follow-up so those connections turn into conversations." },
+        { t: "Email & SMS Nurturing", s: "Welcome, lead-nurture, and customer-retention flows built to move prospects toward a purchase and bring existing customers back." },
+        { t: "Operating Workflows & Automation", s: "Documented day-to-day workflows and practical automation that reduce repetitive work while the founder focuses on customers." },
       ],
-      outcomeTitle: "Built for fast customer acquisition",
+      outcomeTitle: "Focused on revenue during the Fellowship",
       outcomes: [
-        "Turns funded ideas into paying customers before runway shrinks",
-        "Pairs acquisition ads with owned email/SMS lists for higher LTV",
-        "Creates repeatable unit economics ready for follow-on capital",
+        "Matches acquisition channels to each company's business model",
+        "Keeps operator, customer, and investor introductions from going cold",
+        "Shows which marketing spend is producing customers",
       ],
     },
     content: {
       deliverables: [
-        { t: "Daily Short-Form Clipping Engine", s: "Turns founder talks, Tech Tuesdays, podcasts, and VURT episodes into daily TikTok, Reels, and YouTube Shorts." },
-        { t: "VURT Flagship Distribution", s: "Direct placement inside VURT's vertical streaming library, spotlight rows, and CTV apps." },
-        { t: "Sponsor & Brand-Deal Packaging", s: "Media kits, rate cards, and branded vertical series that turn attention into immediate sponsor cash." },
-        { t: "Artist & Creator Rollout Systems", s: "Full label-grade infrastructure for Slip-N-Slide artists and creator ventures: pages, merch, press, and clips." },
+        { t: "Founder Story Production", s: "Short videos and written stories explaining what each Fellowship company does, who it serves, and why customers should choose it." },
+        { t: "Social Clipping", s: "Founder interviews, product demonstrations, and content from The Source events edited into clips for LinkedIn, Instagram, TikTok, and YouTube." },
+        { t: "Proposed VURT Spotlight", s: "A proposed Accelerator Spotlight row featuring SPARC Fellowship companies, with tracked links leading viewers to each company's website." },
+        { t: "Content Tied to Sales", s: "Calls to action and campaign links that connect content to inquiries, sign-ups, and sales in the company's CRM." },
       ],
-      outcomeTitle: "Distribution as a moat",
+      outcomeTitle: "Visibility that supports customer growth",
       outcomes: [
-        "Every portfolio company launches with a built-in media engine",
-        "Cross-promotes cohort companies to VURT's mobile and TV audience",
-        "Turns cultural attention into sponsor and product revenue",
+        "Gives each fellow a reusable library of company content",
+        "Extends the visibility founders gained at SPARC Ignite",
+        "Measures content by the customers and leads it brings in",
       ],
     },
   };
@@ -83,7 +83,7 @@
       kpis: [
         { l: "Cohort Monthly Revenue (Sample)", v: "$418K", d: "+3.4x vs pre-cohort baseline" },
         { l: "Active Qualified Pipeline", v: "1,240", d: "Tracked in Source Custom CRM" },
-        { l: "Sponsor & Brand Deals Closed", v: "14", d: "Across VURT + Demo Day" },
+        { l: "Sponsor & Brand Deals Closed", v: "14", d: "Across VURT + sponsored content" },
         { l: "VURT Spotlight Views", v: "1.9M", d: "Mobile + Apple TV / Android TV" },
       ],
       bars: [
@@ -147,7 +147,7 @@
     },
     saas: {
       kpis: [
-        { l: "B2B Monthly Recurring (Sample)", v: "$142K", d: "SPARC Pipeline Graduate" },
+        { l: "B2B Monthly Recurring (Sample)", v: "$142K", d: "Illustrative B2B company" },
         { l: "Outbound Demos Booked", v: "64/mo", d: "Automated outreach engine" },
         { l: "Sales Cycle Length", v: "19 days", d: "Down from 44 days" },
         { l: "Investor Portal Score", v: "94/100", d: "Series A ready" },
@@ -240,11 +240,11 @@
       id: 1,
       company: "Overtown Verticals Studio",
       founder: "Devon Brooks",
-      track: "Creator & Media",
+      track: "Media",
       rev: "$25K–$100K/mo",
-      stage: "Pitch Ready",
+      stage: "Growing",
       score: 92,
-      need: "Sponsor packaging, social clipping, and VURT series premiere.",
+      need: "Sponsor outreach, customer CRM, and a SPARC founder story for VURT.",
     },
     {
       id: 2,
@@ -252,29 +252,29 @@
       founder: "Camila Reyes",
       track: "Consumer & DTC",
       rev: "$50K–$150K/mo",
-      stage: "Funded",
+      stage: "Growing",
       score: 95,
-      need: "Meta paid acquisition, Klaviyo retention, and VURT branded row sponsor.",
+      need: "Meta paid acquisition, email retention, and conversion tracking.",
     },
     {
       id: 3,
       company: "SplitClear Audio",
       founder: "Marcus Grant",
-      track: "Tech / SPARC",
+      track: "B2B",
       rev: "$10K–$25K/mo",
-      stage: "Review",
+      stage: "Building",
       score: 84,
-      need: "Custom B2B CRM, outbound pipeline, and SPARC Demo Day prep.",
+      need: "Custom B2B CRM, automated outreach, and follow-up on SPARC introductions.",
     },
     {
       id: 4,
-      company: "305 Sound Collective",
+      company: "305 Field Services",
       founder: "Tasha Vance",
-      track: "Slip-N-Slide Artist",
-      rev: "Pre-revenue / Funded Rollout",
-      stage: "Applied",
+      track: "Services",
+      rev: "Pre-revenue",
+      stage: "Onboarding",
       score: 79,
-      need: "Full label infrastructure: rollout site, merch, clipping, VURT doc.",
+      need: "Brand guidelines, conversion website, and lead-nurture emails.",
     },
   ];
   let currentStageFilter = "All";
@@ -324,14 +324,14 @@
         " — " +
         sel.founder +
         "</h4>" +
-        "<p><strong>Track:</strong> " +
+        "<p><strong>Business:</strong> " +
         sel.track +
         " &nbsp;|&nbsp; <strong>Current Revenue:</strong> " +
         sel.rev +
         " &nbsp;|&nbsp; <strong>Readiness Score:</strong> " +
         sel.score +
         "/100</p>" +
-        "<p style='margin:0'><strong>Day-1 Infrastructure Plan:</strong> " +
+        "<p style='margin:0'><strong>Fellowship Growth Plan:</strong> " +
         sel.need +
         "</p>";
     }
@@ -354,7 +354,7 @@
       const founder = document.getElementById("f-founder").value.trim();
       const track = document.getElementById("f-track").value;
       const rev = document.getElementById("f-rev").value;
-      const need = document.getElementById("f-need").value.trim() || "Full Source operating stack & VURT launch.";
+      const need = document.getElementById("f-need").value.trim() || "Full SPARC Fellowship growth intake: brand, website, CRM, and customer acquisition.";
       if (!company || !founder) return;
       const score = rev.includes("100K") ? 94 : rev.includes("25K") ? 88 : 82;
       const newId = applicants.length + 1;
@@ -364,7 +364,7 @@
         founder,
         track,
         rev,
-        stage: "Applied",
+        stage: "Onboarding",
         score,
         need,
       });
@@ -373,7 +373,7 @@
       document.querySelectorAll(".crm-stage-btn").forEach((b) => b.classList.toggle("active", b.dataset.stage === "All"));
       renderCrm();
       const fb = document.getElementById("form-feedback");
-      fb.textContent = "Application scored (" + score + "/100) and routed live into The Source CRM pipeline.";
+      fb.textContent = "Sample fellow added to the SPARC Fellowship CRM with a readiness score of " + score + "/100.";
       fb.classList.add("show");
       appForm.reset();
     });

@@ -1557,3 +1557,80 @@ footer {
   .crm-row { grid-template-columns: 1fr; gap: 8px; }
   .crm-row-badges { justify-content: flex-start; }
 }
+
+
+/* SPARC Fellowship timeline */
+.sparc-subhead {
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  letter-spacing: 0.08em;
+  color: var(--src-ink);
+  margin: 0 0 14px;
+}
+.sparc-path {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 36px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  background: var(--src-white);
+  border: 1px solid var(--src-border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+.sparc-path li {
+  padding: 20px;
+  border-right: 1px solid var(--src-border);
+}
+.sparc-path li:last-child { border-right: 0; }
+.sparc-path h3 { margin: 0 0 8px; font-size: 17px; }
+.sparc-path p { margin: 0; font-size: 13.5px; color: var(--src-muted); }
+.sparc-path li.sparc-now { background: var(--src-aqua); box-shadow: inset 0 -4px 0 var(--src-cyan); }
+.sparc-source { margin: -28px 0 40px; font-size: 12.5px; color: var(--src-muted); }
+.sparc-source a { text-decoration: underline; text-underline-offset: 2px; }
+.crm-sample {
+  display: inline-block;
+  margin-left: 6px;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  vertical-align: middle;
+  color: var(--src-muted);
+}
+@media (max-width: 1024px) {
+  .sparc-path { grid-template-columns: repeat(2, 1fr); }
+  .sparc-path li:nth-child(2) { border-right: 0; }
+  .sparc-path li:nth-child(-n+2) { border-bottom: 1px solid var(--src-border); }
+}
+@media (max-width: 780px) {
+  .sparc-path { grid-template-columns: 1fr; }
+  .sparc-path li { border-right: 0; border-bottom: 1px solid var(--src-border); }
+  .sparc-path li:last-child { border-bottom: 0; }
+}
+
+.crm-header {
+  flex-direction: column;
+  align-items: stretch;
+  gap: 14px;
+}
+.crm-title-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+.crm-title-row h3 { margin: 0; font-size: 20px; }
+.crm-sample { margin-left: 0; white-space: nowrap; }
+.crm-tabs { justify-content: flex-start; }
+@media (max-width: 780px) {
+  .hero .eyebrow { max-width: 100%; width: fit-content; }
+  .crm-tabs { gap: 4px; }
+  .crm-stage-btn { padding: 5px 8px; }
+  .p-meta strong { white-space: normal; overflow-wrap: anywhere; line-height: 1.3; }
+}
+
+@media (max-width: 780px) {
+  .crm-stage-btn { padding: 5px 6px; font-size: 11px; }
+  .crm-tabs { gap: 3px; }
+}
